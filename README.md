@@ -1,7 +1,3 @@
-# Bypass-aware integrity supervision for safety instrumented systems
-
-Code, data and manuscript for a simulation study of a cybersecurity supervision method for safety instrumented systems (SIS), granted as Indian patent IN611347 B1. The study places a seven-function SIS layer on the Tennessee Eastman (TE) process and compares the patented residual risk score, a non-compensatory refinement and conventional baselines over 1000 simulated plant-years.
-
 ## Main findings
 
 - The patent's linear residual risk score is compensatory. It alerts on 15% of logic changes hidden behind a bypass and ranks configuration drift as low severity.
