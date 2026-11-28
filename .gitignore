@@ -1,0 +1,20 @@
+# external simulator (cloned by run_all.sh)
+ext/
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# LaTeX build files
+manuscript/*.aux
+manuscript/*.bbl
+manuscript/*.blg
+manuscript/*.log
+manuscript/*.out
+manuscript/*.spl
+manuscript/*.synctex.gz
+manuscript/*.fls
+manuscript/*.fdb_latexmk
+# OS
+.DS_Store
+Thumbs.db

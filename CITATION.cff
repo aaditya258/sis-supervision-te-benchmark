@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or code, please cite it as below."
+title: "Bypass-aware integrity supervision for safety instrumented systems: Tennessee Eastman SIS benchmark"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Anuj
+    affiliation: "National Institute of Technology Jamshedpur"
+  - family-names: Singh
+    given-names: Koushlendra Kumar
+    affiliation: "National Institute of Technology Jamshedpur"
+  - family-names: Kumar
+    given-names: Vinay
+    affiliation: "National Institute of Technology Jamshedpur"
+date-released: 2026-11-28
+references:
+  - type: patent
+    title: "A system and method for cybersecurity supervision of a safety instrumented system"
+    number: "IN611347 B1"
+    year: 2026
