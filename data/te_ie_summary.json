@@ -1,0 +1,443 @@
+{
+ "sifs": [
+  {
+   "tag": "SIF-01",
+   "name": "Reactor pressure high-high (PAHH)",
+   "col": 1,
+   "sense": "hi",
+   "trip": 2950.0,
+   "limit": 3000.0,
+   "alarm": 2895.0,
+   "unit": "kPa",
+   "sil": 2,
+   "pfd": 0.005,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-02",
+   "name": "Reactor level high-high (LAHH)",
+   "col": 3,
+   "sense": "hi",
+   "trip": 22.5,
+   "limit": 24.0,
+   "alarm": 21.3,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-03",
+   "name": "Reactor level low-low (LALL)",
+   "col": 3,
+   "sense": "lo",
+   "trip": 4.0,
+   "limit": 2.0,
+   "alarm": 11.8,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-04",
+   "name": "Separator level high-high (LAHH)",
+   "col": 4,
+   "sense": "hi",
+   "trip": 11.0,
+   "limit": 12.0,
+   "alarm": 9.0,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-05",
+   "name": "Separator level low-low (LALL)",
+   "col": 4,
+   "sense": "lo",
+   "trip": 2.0,
+   "limit": 1.0,
+   "alarm": 3.3,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-06",
+   "name": "Stripper level high-high (LAHH)",
+   "col": 5,
+   "sense": "hi",
+   "trip": 7.5,
+   "limit": 8.0,
+   "alarm": 6.6,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  },
+  {
+   "tag": "SIF-07",
+   "name": "Stripper level low-low (LALL)",
+   "col": 5,
+   "sense": "lo",
+   "trip": 1.5,
+   "limit": 1.0,
+   "alarm": 3.5,
+   "unit": "m3",
+   "sil": 1,
+   "pfd": 0.05,
+   "pti": 8760.0
+  }
+ ],
+ "ies": [
+  {
+   "tag": "6",
+   "name": "A feed loss (IDV 6)",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    5.416666666666667
+   ],
+   "t_demand_h": 5.416666666666667,
+   "pst_min": 25.8,
+   "resp_min": 60.40000000000001,
+   "hazard": true,
+   "tmax_degC": 120.50596215450885,
+   "pst_min_sd": 2.135415650406282,
+   "shutdown_h": 5.846666666666667,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv10_0",
+   "name": "Reactor cooling-water valve fails closed",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.05333333333333338
+   ],
+   "t_demand_h": 0.05333333333333338,
+   "pst_min": 0.0,
+   "resp_min": 0.0,
+   "hazard": true,
+   "tmax_degC": 158.8236786739627,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.05333333333333338,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv10_100",
+   "name": "Reactor cooling-water valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.09000000000000008
+   ],
+   "t_demand_h": 0.09000000000000008,
+   "pst_min": 0.8000000000000007,
+   "resp_min": 1.4000000000000012,
+   "hazard": true,
+   "tmax_degC": 120.39952943362849,
+   "pst_min_sd": 0.2828427124746193,
+   "shutdown_h": 0.10333333333333343,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv11_0",
+   "name": "Condenser cooling-water valve fails closed",
+   "chain": [
+    1
+   ],
+   "chain_times_h": [
+    0.51
+   ],
+   "t_demand_h": 0.51,
+   "pst_min": 6.600000000000006,
+   "resp_min": 11.000000000000009,
+   "hazard": true,
+   "tmax_degC": 120.74727434947816,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.6200000000000001,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv11_100",
+   "name": "Condenser cooling-water valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.5900000000000001
+   ],
+   "t_demand_h": 0.5900000000000001,
+   "pst_min": 1.999999999999993,
+   "resp_min": 13.400000000000004,
+   "hazard": true,
+   "tmax_degC": 122.57443089894817,
+   "pst_min_sd": 0.2828427124746161,
+   "shutdown_h": 0.6233333333333333,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv1_0",
+   "name": "D feed valve fails closed",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.20333333333333328
+   ],
+   "t_demand_h": 0.20333333333333328,
+   "pst_min": 1.6000000000000014,
+   "resp_min": 3.4000000000000035,
+   "hazard": true,
+   "tmax_degC": 120.39952943362849,
+   "pst_min_sd": 0.2828427124746193,
+   "shutdown_h": 0.22999999999999998,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv1_100",
+   "name": "D feed valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    1.2366666666666668
+   ],
+   "t_demand_h": 1.2366666666666668,
+   "pst_min": 1.1999999999999833,
+   "resp_min": 2.9999999999999893,
+   "hazard": true,
+   "tmax_degC": 121.07842369676437,
+   "pst_min_sd": 1.2560739669470201e-14,
+   "shutdown_h": 1.2566666666666666,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv2_0",
+   "name": "E feed valve fails closed",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.4533333333333333
+   ],
+   "t_demand_h": 0.4533333333333333,
+   "pst_min": 1.4000000000000012,
+   "resp_min": 3.200000000000003,
+   "hazard": true,
+   "tmax_degC": 120.39952943362849,
+   "pst_min_sd": 0.2828427124746193,
+   "shutdown_h": 0.4766666666666666,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv2_100",
+   "name": "E feed valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    1.1233333333333333
+   ],
+   "t_demand_h": 1.1233333333333333,
+   "pst_min": 1.7999999999999972,
+   "resp_min": 4.199999999999999,
+   "hazard": true,
+   "tmax_degC": 120.54312965649665,
+   "pst_min_sd": 1.2560739669470201e-14,
+   "shutdown_h": 1.1533333333333333,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv3_0",
+   "name": "A feed valve fails closed",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    5.419999999999999
+   ],
+   "t_demand_h": 5.419999999999999,
+   "pst_min": 25.600000000000005,
+   "resp_min": 60.40000000000001,
+   "hazard": true,
+   "tmax_degC": 120.50594154251066,
+   "pst_min_sd": 2.3151673805580617,
+   "shutdown_h": 5.846666666666667,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv3_100",
+   "name": "A feed valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    3.216666666666667
+   ],
+   "t_demand_h": 3.216666666666667,
+   "pst_min": null,
+   "resp_min": 478.0,
+   "hazard": false,
+   "tmax_degC": 120.50095071065746,
+   "pst_min_sd": null,
+   "shutdown_h": null,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv4_0",
+   "name": "A/C feed valve fails closed",
+   "chain": [
+    2,
+    4
+   ],
+   "chain_times_h": [
+    1.9366666666666668,
+    3.4899999999999998
+   ],
+   "t_demand_h": 1.9366666666666668,
+   "pst_min": 97.0,
+   "resp_min": 182.0,
+   "hazard": true,
+   "tmax_degC": 120.40609387124385,
+   "pst_min_sd": 0.28284271247460296,
+   "shutdown_h": 3.5533333333333332,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv4_100",
+   "name": "A/C feed valve fails open",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    0.10000000000000009
+   ],
+   "t_demand_h": 0.10000000000000009,
+   "pst_min": 1.200000000000001,
+   "resp_min": 2.400000000000002,
+   "hazard": true,
+   "tmax_degC": 120.78338416595217,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.1200000000000001,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv5_0",
+   "name": "Compressor recycle valve fails closed",
+   "chain": [
+    0
+   ],
+   "chain_times_h": [
+    9.053333333333333
+   ],
+   "t_demand_h": 9.053333333333333,
+   "pst_min": 5.199999999999996,
+   "resp_min": 10.999999999999979,
+   "hazard": true,
+   "tmax_degC": 120.74595372223001,
+   "pst_min_sd": 0.5656854249492259,
+   "shutdown_h": 9.139999999999999,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv5_100",
+   "name": "Compressor recycle valve fails open",
+   "chain": [
+    0,
+    1
+   ],
+   "chain_times_h": [
+    0.10000000000000009,
+    0.37666666666666665
+   ],
+   "t_demand_h": 0.10000000000000009,
+   "pst_min": 18.399999999999995,
+   "resp_min": 27.399999999999995,
+   "hazard": true,
+   "tmax_degC": 121.1058597567055,
+   "pst_min_sd": 7.919595949289333,
+   "shutdown_h": 0.49666666666666665,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv7_0",
+   "name": "Separator underflow valve fails closed",
+   "chain": [
+    3
+   ],
+   "chain_times_h": [
+    0.20999999999999996
+   ],
+   "t_demand_h": 0.20999999999999996,
+   "pst_min": 1.8000000000000016,
+   "resp_min": 5.400000000000005,
+   "hazard": true,
+   "tmax_degC": 120.40627861669527,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.24,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv7_100",
+   "name": "Separator underflow valve fails open",
+   "chain": [
+    4
+   ],
+   "chain_times_h": [
+    0.07000000000000006
+   ],
+   "t_demand_h": 0.07000000000000006,
+   "pst_min": 1.200000000000001,
+   "resp_min": 2.400000000000002,
+   "hazard": true,
+   "tmax_degC": 120.74610847640128,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.09000000000000008,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv8_0",
+   "name": "Stripper product valve fails closed",
+   "chain": [
+    5
+   ],
+   "chain_times_h": [
+    0.1299999999999999
+   ],
+   "t_demand_h": 0.1299999999999999,
+   "pst_min": 0.6000000000000005,
+   "resp_min": 2.9999999999999893,
+   "hazard": true,
+   "tmax_degC": 120.39952943362849,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.1399999999999999,
+   "n_runs": 3
+  },
+  {
+   "tag": "mv8_100",
+   "name": "Stripper product valve fails open",
+   "chain": [
+    6
+   ],
+   "chain_times_h": [
+    0.1100000000000001
+   ],
+   "t_demand_h": 0.1100000000000001,
+   "pst_min": 1.1999999999999877,
+   "resp_min": 5.3999999999999915,
+   "hazard": true,
+   "tmax_degC": 120.7121473184628,
+   "pst_min_sd": 0.0,
+   "shutdown_h": 0.1299999999999999,
+   "n_runs": 3
+  }
+ ]
+}
